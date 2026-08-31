@@ -20,7 +20,7 @@ A Python data pipeline that extracts live cryptocurrency prices from the CoinGec
 
 ## Architecture
 
-CoinGecko API → Extract (requests) → Transform (Python) → Load (PostgreSQL) → scheduled daily
+CoinGecko API → Extract (requests) → Transform (Python) → Load (PostgreSQL) → scheduled weekly
 
 ## Key engineering practices
 
